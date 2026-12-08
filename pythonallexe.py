@@ -150,7 +150,7 @@
 #     return insideCaller
 # result = call()
 
-# class Plant():
+# class Plant:
 #     def __init__(self,name, watered = False):
 #         self.name = name
 #         self.watered = watered
@@ -173,5 +173,73 @@
 # print(room.target)
 # room.adjust(-1)
 # print(room.target)
+
+
+
+# class Badge:
+#     issued = 0
+#     def __init__(self,name):
+#         self.name = name
+#         Badge.issued += 1
+#         self.number = Badge.issued
+# a = Badge("Mai")
+# b = Badge("Nok")
+# print(a.number, b.number, Badge.issued)
+# c = Badge("Kit")
+# print(a.number, c.number, Badge.issued)
+
+# class BookCopy:
+#     def __init__(self,title):
+#         self.title = title
+#         self.borrower = None
+#     def borrow(self,name):
+#         if self.borrower is None:
+#             self.borrower = name
+#             return True
+#         return False
+#     def return_book(self,name):
+#         if self.borrower == name:
+#             self.borrower = None
+#             return True
+#         return False
+# book = BookCopy("Moon Atlas")
+# print(book.borrow("Mai"), book.borrow("Nok"))
+# print(book.return_book("Nok"), book.borrower)
+# print(book.return_book("Mai"), book.borrower)
+# print(book.borrow("Nok"))
+
+# class GuestList:
+#     def __init__(self):
+#         self.names = []
+#     def invite(self,name):
+#         name = name.lower()
+#         if name not in self.names:
+#             self.names.append(name)
+#     def __len__(self):
+#         return len(self.names)
+#     def __contains__(self,name):
+#         return name.lower() in self.names
+# guests = GuestList()
+# guests.invite("Mali")
+# guests.invite("mali")
+# guests.invite("Nok")
+# print(len(guests))
+# print("MALI" in guests)
+# print("Mal" in guests)
+
+# class RunningAverage:
+#     def __init__(self):
+#         self.total = 0
+#         self.count = 0
+#     def __call__(self,number):
+#         self.total += number
+#         self.count += 1
+#         average = self.total / self.count
+#         return average
+# a, b = RunningAverage(), RunningAverage()
+# print(a(10), a(20))
+# print(b(100), a(30))
+
+
 
 
