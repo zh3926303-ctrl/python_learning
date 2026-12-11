@@ -241,5 +241,37 @@
 # print(b(100), a(30))
 
 
+# class Move:
+#     def __init__(self,dx,dy):
+#         self.dx = dx
+#         self.dy = dy
+#     def __add__(self,other):
+#         return Move(self.dx + other.dx , self.dy + other.dy)
+#     def __eq__(self, other):
+#         if not isinstance(other, Move):
+#             return NotImplemented
+#         return self.dx == other.dx and self.dy == other.dy
+
+# first = Move(2, 1)
+# second = Move(-2, 4)
+# combined = first + second
+# print(combined == Move(0, 5))
+# print(combined == Move(5, 0))
+# print(first.dx, first.dy)
+
+
+# class StampCard:
+#     def __init__(self, stamps_needed):
+#         self.stamps_needed = stamps_needed
+#         self.stamps = 0
+#     def __call__(self):
+#         self.stamps += 1
+#         if self.stamps == self.stamps_needed:
+#             self.stamps = 0
+#             return True
+#         return False
+# card = StampCard(3)
+# print(card(), card(), card())
+# print(card(), card.stamps)
 
 
